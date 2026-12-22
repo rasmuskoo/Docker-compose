@@ -8,3 +8,8 @@ services:
     image: rasmuskoo/example-backend
     ports:
       - 127.0.0.1:8080:8080
+    environment:
+      - REDIS_HOST=redis
+
+  redis:
+    image: redis
